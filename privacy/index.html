@@ -37,8 +37,7 @@
 <h3>Hesap ve bulut kaydı</h3>
 <p>Oyunu hesapsız, yerel kayıtla misafir olarak oynayabilirsiniz; kendi hesap sistemimiz yoktur. İsterseniz Ayarlar → <strong>İlerlemeni güvenceye al</strong> bölümünden <strong>Google Play Games</strong> (iOS'ta Game Center) ile bağlanabilirsiniz. Bağlandığınızda:</p>
 <ul>
-<li>Oyuncu kimliğiniz ve oyuncu adınız, hesabın bağlı olduğunu göstermek ve doğru hesaba kaydetmek için cihazınızda saklanır.</li>
-<li>Oyun kaydınızda daha önce bir ad yoksa oyuncu adınız kaydın içine de yazılır ve bulut kaydıyla birlikte hesabınıza gider.</li>
+<li>Oyuncu kimliğiniz ve oyuncu adınız, hesabın bağlı olduğunu göstermek ve doğru hesaba kaydetmek için yalnızca cihazınızda saklanır; oyun kaydına yazılmaz, bize gönderilmez.</li>
 <li>Android'de oyunda ödülünü aldığınız başarımlar Play Games'e bildirilir ve Play Games profilinizde açılır. Hangilerinin bildirildiği, oyuncu kimliğinizle birlikte cihazınızda tutulur. iOS'ta başarım gönderilmez.</li>
 <li>Oyun ilerlemeniz, cihaz değiştirdiğinizde geri yükleyebilmeniz için Play Games kayıtlı oyunlar hizmetine (iOS'ta Game Center / iCloud) yazılır. Bu kayıt sizin Google (veya Apple) hesabınızda tutulur; sunucularımıza gönderilmez ve biz erişmeyiz.</li>
 <li>Girişi Google (veya Apple) yapar; şifrenizi ya da e-posta adresinizi görmeyiz.</li>
@@ -52,9 +51,12 @@
 
 <h3>Veri silme</h3>
 <ul>
-<li><strong>Oyun kaydı:</strong> Ayarlar → <strong>Oyun kaydını sil</strong>, kaydı (içindeki oyuncu adıyla) ve cihazdaki yedek kopyalarını siler, varsa bulut bağlantısını keser. Dil ve ses gibi ayarlar kalır.</li>
-<li><strong>Hesap bağlantısı:</strong> Ayarlar → <strong>İlerlemeni güvenceye al</strong> → <strong>Bulut bağlantısını kes</strong>, oyuncu kimliğinizi, hesap bağlantısı için saklanan adı ve bildirilen başarımların listesini cihazdan siler. Oyun kaydının içine yazılmış oyuncu adı kayıtta kalır; onu silmek için oyun kaydını silin.</li>
-<li><strong>Buluttaki kayıt ve başarımlar:</strong> Yukarıdaki iki işlem bunlara dokunmaz; hesabınızda kalırlar. Google Play Games uygulamasının ayarlarından ya da Google hesabınızdan (iOS'ta iCloud ayarlarından) silebilirsiniz. Bunlar sizin hesabınızda durduğu için sizin yerinize silemeyiz; nasıl yapılacağını bize sorabilirsiniz.</li>
+<li><strong>Oyun kaydı:</strong> Ayarlar → <strong>Oyun kaydını sil</strong>, kaydı ve cihazdaki yedek kopyalarını siler, varsa bulut bağlantısını keser. Dil ve ses gibi ayarlar kalır.</li>
+<li><strong>Hata raporları ve sürüm kontrolü:</strong> <strong>Oyun kaydını sil</strong>, Firebase kurulum kimliğinizi de sildirir. Firebase, sürüm kontrolü için bu kimliğe bağlı verileri en geç 180 gün içinde siler; hata raporlarını ise 90 gün saklar, sonra silmeye başlar. O sırada internet yoksa istek, oyun yeniden açıldığında tamamlanır.</li>
+<li><strong>Kullanım ölçümü:</strong> Aynı düğme ölçüm kimliğinizi sıfırlar; sonraki kullanımınız eskisiyle eşleştirilemez. Daha önce toplanan ölçüm verisini de sildirmek isterseniz kaydı silmeden <strong>önce</strong> Ayarlar → <strong>Veri silme isteği</strong> ile bize yazın. E-postadaki kimlikle verinizi bulup Google Analytics'ten sileriz. İstek göndermezseniz kişi düzeyindeki ölçüm verisi son oynayışınızdan itibaren en fazla 14 ay saklanır.</li>
+<li><strong>Reklam verisi:</strong> Reklam kimliğinizi telefonunuzun Google ayarlarındaki <strong>Reklamlar</strong> bölümünden silebilir ya da sıfırlayabilirsiniz.</li>
+<li><strong>Hesap bağlantısı:</strong> Ayarlar → <strong>İlerlemeni güvenceye al</strong> → <strong>Bulut bağlantısını kes</strong>, oyuncu kimliğinizi, hesap bağlantısı için saklanan adı ve bildirilen başarımların listesini cihazdan siler.</li>
+<li><strong>Buluttaki kayıt ve başarımlar:</strong> Yukarıdaki işlemler bunlara dokunmaz; hesabınızda kalırlar. Google Play Games uygulamasının ayarlarından ya da Google hesabınızdan (iOS'ta iCloud ayarlarından) silebilirsiniz. Bunlar sizin hesabınızda durduğu için sizin yerinize silemeyiz; nasıl yapılacağını bize sorabilirsiniz.</li>
 <li><strong>Uygulamayı kaldırmak</strong> cihazdaki tüm oyun verisini siler. Cihazınızın yedeklemesi açıksa yedekteki kopya hesabınızda kalabilir ve oyunu yeniden kurduğunuzda geri gelebilir.</li>
 </ul>
 
@@ -96,8 +98,7 @@
 <h3>Account and cloud save</h3>
 <p>You can play without an account, as a guest with a local save; we do not run our own account system. If you want, you can connect with <strong>Google Play Games</strong> (Game Center on iOS) in Settings → <strong>Keep your progress safe</strong>. When you connect:</p>
 <ul>
-<li>Your player ID and player name are stored on your device, to show that your account is linked and to save to the right account.</li>
-<li>If your game save has no name yet, your player name is also written into the save and goes to your account with the cloud save.</li>
+<li>Your player ID and player name are stored only on your device, to show that your account is linked and to save to the right account; they are not written into the game save and are not sent to us.</li>
 <li>On Android, achievements whose rewards you claim in the game are reported to Play Games and unlocked in your Play Games profile. The list of reported achievements is kept on your device together with your player ID. No achievements are sent on iOS.</li>
 <li>Your game progress is written to the Play Games saved games service (Game Center / iCloud on iOS) so you can restore it on another device. This save is kept in your own Google (or Apple) account; it is not sent to our servers and we cannot access it.</li>
 <li>Sign-in is handled by Google (or Apple); we never see your password or email address.</li>
@@ -111,9 +112,12 @@
 
 <h3>Data deletion</h3>
 <ul>
-<li><strong>Game save:</strong> Settings → <strong>Delete game save</strong> deletes the save (with the player name in it) and its backup copies on the device, and disconnects the cloud account if one is linked. Settings such as language and sound stay.</li>
-<li><strong>Account link:</strong> Settings → <strong>Keep your progress safe</strong> → <strong>Disconnect Cloud Save</strong> removes your player ID, the name stored for the account link and the list of reported achievements from the device. A player name written into the game save stays in the save; to delete it, delete the game save.</li>
-<li><strong>Cloud save and achievements:</strong> the two actions above do not touch these; they stay in your account. You can delete them from the Google Play Games app settings or your Google Account (on iOS, from iCloud settings). Because they are kept in your own account we cannot delete them for you; you can ask us how to do it.</li>
+<li><strong>Game save:</strong> Settings → <strong>Delete game save</strong> deletes the save and its backup copies on the device, and disconnects the cloud account if one is linked. Settings such as language and sound stay.</li>
+<li><strong>Crash reports and version check:</strong> <strong>Delete game save</strong> also requests deletion of your Firebase installation ID. Firebase deletes the version check data tied to this ID within 180 days at the latest; it keeps crash reports for 90 days and then starts removing them. If there is no internet at that moment, the request is completed when the game is opened again.</li>
+<li><strong>Usage measurement:</strong> The same button resets your measurement ID, so your later use cannot be matched with your earlier use. If you also want the measurement data collected so far deleted, write to us with Settings → <strong>Request data deletion</strong> <strong>before</strong> you delete the save. We find your data with the ID in the email and delete it from Google Analytics. If you do not send a request, user-level measurement data is kept for at most 14 months after you last played.</li>
+<li><strong>Ad data:</strong> You can delete or reset your advertising ID in the <strong>Ads</strong> section of your phone's Google settings.</li>
+<li><strong>Account link:</strong> Settings → <strong>Keep your progress safe</strong> → <strong>Disconnect Cloud Save</strong> removes your player ID, the name stored for the account link and the list of reported achievements from the device.</li>
+<li><strong>Cloud save and achievements:</strong> The actions above do not touch these; they stay in your account. You can delete them from the Google Play Games app settings or your Google Account (on iOS, from iCloud settings). Because they are kept in your own account we cannot delete them for you; you can ask us how to do it.</li>
 <li><strong>Uninstalling the app</strong> removes all game data from the device. If your device backup is on, a copy in the backup may stay in your account and may come back when you reinstall the game.</li>
 </ul>
 
